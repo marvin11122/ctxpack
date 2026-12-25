@@ -1,0 +1,6 @@
+/ctxpack
+*.exe
+*.test
+/dist/
+*.zip
+.DS_Store
